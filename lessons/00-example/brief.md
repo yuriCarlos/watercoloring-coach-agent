@@ -2,6 +2,10 @@
 
 > This is an example brief so you can see the format. Real lessons start at 01.
 
+![Target result](example.png)
+
+*Above: the target — three even fields in light, medium and dark values of one color.*
+
 **Stage:** Phase 1 · Flat wash
 **Time:** ~30 min
 **Materials:** one color (any), a flat or round brush, watercolor paper taped down,

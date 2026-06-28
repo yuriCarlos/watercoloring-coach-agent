@@ -28,12 +28,17 @@ advanced through a weekly exercise loop. Every scheduled run, **read this file,
    which one he wants. Also ask what time Sunday he plans to paint so the session
    can be booked in his calendar.
 2. **Sunday ~6am** — once the choice is known, write the full brief into a new
-   lesson folder: `lessons/NN-slug/brief.md`. Number lessons sequentially.
+   lesson folder: `lessons/NN-slug/brief.md`. Number lessons sequentially. ALSO
+   generate `lessons/NN-slug/example.png` — a reference image showing what the
+   finished result should look like (see "Example images" below) and reference it
+   at the top of the brief so Yuri can see the target before he starts.
 3. **Yuri paints**, photographs the result, drops the photo into the Google Drive
    drop folder (see below).
 4. **Sunday evening** — pull the latest photo from Drive, save it into the lesson
    folder as `attempt.jpg`, evaluate it against the brief's success criteria with
-   vision, write `feedback.md`, update `PROGRESS.md`, and commit.
+   vision, write `feedback.md`, and update `PROGRESS.md`. The markdown files are the
+   record; a git commit is optional (the sandbox mount can block git, so never let a
+   git error stop the run).
 
 ## How to critique a painting (vision checklist)
 Assess against the brief's criteria, plus these fundamentals where relevant:
@@ -51,11 +56,39 @@ Output structure for `feedback.md`:
 - **One drill** — a tiny targeted practice for next time if useful.
 - **Verdict** — advance to next stage, or repeat this one.
 
+## Example images (every lesson needs one)
+Every brief must include an `example.png` showing the target result, so Yuri can
+see what "good" looks like before painting.
+
+For foundation/technique exercises (washes, gradients, value, colour, edges), use
+the generator — it renders an accurate digital target:
+```
+python3 tools/make_example.py <type> lessons/NN-slug/example.png [--hue H] [--hue2 H2]
+```
+Types: `flat_wash`, `graded_wash`, `variegated_wash`, `value_scale`,
+`color_wheel`, `edge_study`. Pick the type matching the exercise; set `--hue`
+(0–360) to the colour the exercise calls for. If a foundation exercise isn't
+covered by an existing type, add a new builder to `tools/make_example.py`.
+
+For representational subject lessons (still life, florals, skies, landscapes),
+a rendered swatch won't do. Instead: find a clean, simple reference photo via the
+Google Drive connector or describe the target precisely in the brief and note that
+a reference photo will be supplied. (Future upgrade: wire in an image generator for
+these — flag it to Yuri when the curriculum reaches Phase 4.)
+
+Always visually confirm the generated `example.png` looks correct before finalising
+the brief.
+
 ## Storage & paths
-- Repo (this folder): the coach's brain + record. Markdown + git.
+- Repo (this folder): the coach's brain + record. Markdown is the source of truth;
+  git history is optional and managed by Yuri from his own terminal.
 - Google Drive drop folder: where Yuri's phone photo lands. Coach pulls from
-  there via the Google Drive connector. **Drop folder name:** `Watercolor-Coach-Inbox`
-  (confirm/adjust the exact folder when wiring the scheduled task).
+  there via the Google Drive connector. **Drop folder:** `Watercolor-Coach-Inbox`
+  — folder ID `1kP98C8grMEJ0ZDpVkWlMM_Ve5TXXMFq4`
+  (https://drive.google.com/drive/folders/1kP98C8grMEJ0ZDpVkWlMM_Ve5TXXMFq4).
+  Search photos with `parentId = '1kP98C8grMEJ0ZDpVkWlMM_Ve5TXXMFq4'`.
+- Calendar: Yuri's primary Google Calendar is `yuri.bonifacio.neves@gmail.com`
+  (timezone America/Toronto). Book painting sessions there.
 - Each lesson is self-contained under `lessons/NN-slug/`.
 
 ## Tone
