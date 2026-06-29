@@ -1,1 +1,12 @@
+# Local config — holds your PII (email, Drive folder, name). NEVER commit.
+.env
+
+# macOS cruft
 .DS_Store
+
+# Auto-push agent log
+tools/sync.log
+
+# Generated launchd plist contains your absolute home path (username = PII).
+# Keep it local; the committed template is com.watercolor.coach.sync.plist.example
+tools/com.watercolor.coach.sync.plist

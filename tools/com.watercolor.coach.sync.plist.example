@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.watercolor.coach.sync</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>__REPO_DIR__/tools/git-sync.sh</string>
+  </array>
+
+  <!-- Run once a day at this time, and once when first loaded (RunAtLoad). -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>__SYNC_HOUR__</integer>
+    <key>Minute</key>
+    <integer>__SYNC_MINUTE__</integer>
+  </dict>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>__REPO_DIR__/tools/sync.log</string>
+  <key>StandardErrorPath</key>
+  <string>__REPO_DIR__/tools/sync.log</string>
+</dict>
+</plist>

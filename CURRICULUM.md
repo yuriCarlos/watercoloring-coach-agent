@@ -1,9 +1,9 @@
 # CURRICULUM.md — Watercolor: Scratch → Advanced
 
 The full learning path. Each stage lists the skill, why it matters, and the
-observable criteria that mean it's "passed". The coach moves Yuri through these
+observable criteria that mean it's "passed". The coach moves the student through these
 in order, repeating a stage when criteria aren't met. Roughly grouped into four
-phases. This is a living document — refine as Yuri progresses.
+phases. This is a living document — refine as the student progresses.
 
 ---
 
@@ -108,4 +108,4 @@ Gesture, confident single-stroke marks, knowing when to stop.
 ## Beyond
 Once Phase 4 is solid: longer multi-session paintings, working from life/photos,
 developing a personal subject focus and style. The coach proposes a specialization
-path here based on what Yuri enjoys most.
+path here based on what the student enjoys most.

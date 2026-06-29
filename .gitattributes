@@ -1,3 +1,7 @@
-*.jpg filter=lfs
-# keep photos but ignore OS cruft
-.DS_Store
+# Treat painting photos and example images as binary (no LFS required).
+*.jpg binary
+*.jpeg binary
+*.png binary
+
+# Normalize line endings for text files.
+* text=auto

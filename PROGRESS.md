@@ -1,4 +1,4 @@
-# PROGRESS.md — Yuri's Watercolor Journey
+# PROGRESS.md — Watercolor Journey
 
 The coach updates this every week. Single source of truth for "where am I".
 
